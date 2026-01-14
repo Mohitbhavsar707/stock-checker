@@ -1,0 +1,18 @@
+# Node
+node_modules/
+.npmrc
+npm-debug.log*
+
+# Logs and runtime
+logs/
+*.log
+/tmp/
+
+# OS
+.DS_Store
+
+# Env
+.env
+
+# Editor
+.vscode/

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stock Checker</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Stock Checker</h1>
+      <p>Enter a ticker (e.g., AAPL, MSFT) and press Enter.</p>
+    </header>
+
+    <main>
+      <form id="form">
+        <input id="ticker" type="text" placeholder="Ticker" autocomplete="off" />
+        <button type="submit">Get price</button>
+      </form>
+
+      <section id="result" aria-live="polite"></section>
+      <section>
+        <h2>History</h2>
+        <ul id="history"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <small>Data via Stooq. No API key required.</small>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
